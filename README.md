@@ -1,3 +1,8 @@
+## UHI-Points-Hook (with Decay and Redemption mechanism)
+
+As a part of the UHI assignment, I've implemented a [PointsHook](https://github.com/haardikk21/points-hook) contract, but with custom functionality of the points decaying over time, and the possibility to redeem the points (w/o any logic behind it, though). 
+Decay mechanism could potentially encourage users to stay active, because if the don't - the point value decreases over time, therefore, the users are motivated to trade more in order to maintain and grow their points. And redemption mechanism allows users to convert their points to something valuable by burning them - like other NFTs, coupons, even physical items.
+
 ## Foundry
 
 **Foundry is a blazing fast, portable and modular toolkit for Ethereum application development written in Rust.**
